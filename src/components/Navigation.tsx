@@ -77,6 +77,7 @@ const Navigation = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? "Close menu" : "Open menu"}
               className="text-white transition-colors duration-200 z-50 hover:text-cyan-400"
             >
               {isOpen ? <X size={28} /> : <Menu size={28} />}

@@ -184,6 +184,7 @@ const Contact = () => {
                   <a
                     key={index}
                     href={social.url}
+                    aria-label={social.label}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`p-3 bg-white/10 backdrop-blur-sm rounded-lg text-white ${social.color} transition-all duration-300 hover:scale-110 hover:bg-white/20`}
@@ -280,7 +281,7 @@ const Contact = () => {
         </div>
 
         <div className="mt-16 text-center border-t border-white/10 pt-8">
-          <p className="text-blue-200/80">
+          <p className="text-blue-200/80" suppressHydrationWarning>
             © {new Date().getFullYear()} Chandupa Sasmitha. Built with React and
             Tailwind CSS.
           </p>

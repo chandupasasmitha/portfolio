@@ -27,7 +27,7 @@ const Hero = () => {
         <div className="space-y-8 animate-fade-in-up">
           <div className="space-y-4">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight">
-              <span className="block">Hi, I'm</span>
+              <span className="block">Hi, I'm</span>{" "}
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-400 mt-2">
                 Chandupa Sasmitha
               </span>
