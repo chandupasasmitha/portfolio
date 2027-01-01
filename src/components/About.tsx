@@ -68,6 +68,9 @@ const About = () => {
                 <img
                   src={profileImage}
                   alt="Chandupa Sasmitha"
+                  width={512}
+                  height={507}
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>

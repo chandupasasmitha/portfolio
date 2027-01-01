@@ -1,11 +1,11 @@
 import React from "react";
 import { ExternalLink, Github, Code, Smartphone, Globe } from "lucide-react";
-import npkImage from "../assets/npk.png";
+import npkImage from "../assets/npk-tracker.jpg";
 import npkJpeg from "../assets/npk.jpg";
-import appImage from "../assets/travelwishapp.png";
-import portfolioImage from "../assets/portfolio.png";
+import appImage from "../assets/travelwishapp.jpg";
+import portfolioImage from "../assets/portfolio.jpg";
 import bobaImage from "../assets/bobalicious.jpeg";
-import webImage from "../assets/travelwishweb.png";
+import webImage from "../assets/travelwishweb.jpg";
 import budgetImage from "../assets/budgetwise.png";
 import wasteImage from "../assets/waste.jpg";
 import skyCast from "../assets/skycast.jpg";
@@ -100,7 +100,7 @@ const Projects = () => {
       icon: <Globe className="text-blue-500" size={20} />,
       status: "Completed",
       github: "https://github.com/chandupasasmitha/portfolio",
-      demo: "chandupasasmitha.me",
+      demo: "https://portfolio-4bx3.vercel.app/",
     },
     {
       title: "Smart Soil Monitor (NPK)",
@@ -139,6 +139,18 @@ const Projects = () => {
   return (
     <section id="projects" className="py-20 bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          ref={titleRef}
+          className={`text-center mb-16 transition-all duration-700 ease-out ${
+            isTitleInView
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-10"
+          }`}
+        >
+          <h2 className="text-4xl font-bold text-white mb-4">Projects</h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto"></div>
+        </div>
+
         <div ref={gridRef} className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
@@ -153,7 +165,8 @@ const Projects = () => {
               <div className="relative overflow-hidden">
                 <img
                   src={project.image}
-                  alt={project.title}
+                  alt={`${project.title} project preview`}
+                  loading="lazy"
                   className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
